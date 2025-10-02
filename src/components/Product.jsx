@@ -14,7 +14,9 @@ useEffect(()=>{
 
 const getProduct = async() =>{
   const response = await axios.get('https://dummyjson.com/products');
+  
   setProd(response.data.products);
+
 }
 
   return (

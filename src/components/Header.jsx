@@ -16,7 +16,7 @@ function Header() {
 
   const handleLogOut = () => {
     localStorage.removeItem("loggedIn")
-    navigate("/")
+    navigate("/login")
   }
 
   return (
@@ -51,7 +51,7 @@ function Header() {
           </Form>
           {isLoggedIn? <>
             {/* <Link className='d-flex justify-content-between align-items-center text-white text-decoration-none'>{userName.fName}{userName.lName}</Link> */}
-            <NavDropdown title={userName.fName+userName.lName} id="basic-nav-dropdown" className='text-white'>
+            <NavDropdown title={userName.lName+' '+userName.fName} id="basic-nav-dropdown" className='text-white'>
               <NavDropdown.Item href="#action/3.1">Profile</NavDropdown.Item>
               <NavDropdown.Divider />
               <NavDropdown.Item href="#action/3.2" onClick={handleLogOut}>Log Out</NavDropdown.Item>
